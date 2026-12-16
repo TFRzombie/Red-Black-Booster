@@ -6,7 +6,7 @@ A Chrome extension for dark mode, tab sleeping, tracker blocking and cookie clea
 
 - **Dark mode** for light websites, with an option to turn it off for the current site.
 - **Tab sleeping** for idle tabs after 5, 15, 30 or 60 minutes. Pinned tabs, audible tabs, the active tab, tabs where you typed something and pages without the content script are skipped. The popup has a **Sleep other tabs now** button.
-- **Privacy shield** that blocks a short list of known tracker domains, sets the `Sec-GPC: 1` header, removes common tracking parameters from links and turns off third-party cookies, hyperlink auditing, ad topics, ad measurement and WebRTC local IP sharing in Chrome. Turning the shield off restores your earlier Chrome settings.
+- **Privacy shield** that blocks a short list of known tracker domains, sets the `Sec-GPC: 1` header, removes common tracking parameters from links and turns off third-party cookies, hyperlink auditing, ad topics and ad measurement in Chrome. It also sets WebRTC to use only the public network interface so local IP addresses are not shared. Turning the shield off restores your earlier Chrome settings.
 - **Cookie cleanup** that deletes cookies and site storage for sites after you leave them. There is a 60-second delay, and sites that are still open are not cleared. You can keep cookies for the current site in the popup.
 
 ## Install
@@ -56,6 +56,7 @@ The extension does not send data anywhere.
 - Dark mode uses a page filter, so fixed headers or menus may move on some sites. Chrome's own pages and the Chrome Web Store cannot be darkened.
 - The tracker list is short and does not block every ad or tracker.
 - Some Chrome privacy settings can only be turned off by extensions. When you turn the shield off, those reset to Chrome's default.
+- Chrome's partitioned cookies (CHIPS) may not be cleared by cookie cleanup.
 
 ## Author
 

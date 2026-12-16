@@ -1,0 +1,16 @@
+:root {
+  --bg: #111113;
+  --card: #18181b;
+  --line: #2a2a2e;
+  --text: #ededee;
+  --dim: #98989f;
+  --red: #d81e24;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 13px/1.45 "Segoe UI", system-ui, sans-serif; }
+button, select { font: inherit; color: inherit; background: var(--card); border: 1px solid var(--line); border-radius: 6px; padding: 6px 10px; cursor: pointer; }
+button:hover, select:hover { background: #222226; }
+:focus-visible { outline: 2px solid var(--red); outline-offset: 2px; }
+header { display: flex; align-items: center; gap: 10px; }
+header b { flex: 1; font-size: 14px; font-weight: 600; }
+header small { color: var(--dim); }
